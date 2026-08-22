@@ -1,0 +1,223 @@
+[
+  {
+    "text": "dại",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "A82.0"
+    ],
+    "assertions": [],
+    "position": [
+      315,
+      318
+    ]
+  },
+  {
+    "text": "Bệnh dại",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "A82.0"
+    ],
+    "assertions": [],
+    "position": [
+      540,
+      548
+    ]
+  },
+  {
+    "text": "Lyssavirus",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "Z20.3"
+    ],
+    "assertions": [],
+    "position": [
+      855,
+      865
+    ]
+  },
+  {
+    "text": "điên",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      1070,
+      1074
+    ]
+  },
+  {
+    "text": "Bệnh dại",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "A82.0"
+    ],
+    "assertions": [],
+    "position": [
+      1099,
+      1107
+    ]
+  },
+  {
+    "text": "vaccine phòng dại",
+    "type": "THUỐC",
+    "candidates": [
+      "8080"
+    ],
+    "assertions": [],
+    "position": [
+      1312,
+      1329
+    ]
+  },
+  {
+    "text": "bệnh dại",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "A82.9"
+    ],
+    "assertions": [
+      "isNegated"
+    ],
+    "position": [
+      1994,
+      2002
+    ]
+  },
+  {
+    "text": "dạibao",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "K86.2"
+    ],
+    "assertions": [],
+    "position": [
+      2184,
+      2190
+    ]
+  },
+  {
+    "text": "đau ngực trái",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      2243,
+      2256
+    ]
+  },
+  {
+    "text": "đau sau xương ức",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      2269,
+      2285
+    ]
+  },
+  {
+    "text": "bệnh dại",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "A82.9"
+    ],
+    "assertions": [],
+    "position": [
+      603,
+      611
+    ]
+  },
+  {
+    "text": "Bệnh dại",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "A82.0"
+    ],
+    "assertions": [],
+    "position": [
+      653,
+      661
+    ]
+  },
+  {
+    "text": "bệnh dại",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "A82.9"
+    ],
+    "assertions": [],
+    "position": [
+      736,
+      744
+    ]
+  },
+  {
+    "text": "Bệnh dại",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "A82.0"
+    ],
+    "assertions": [],
+    "position": [
+      820,
+      828
+    ]
+  },
+  {
+    "text": "Bệnh dại",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "A82.0"
+    ],
+    "assertions": [],
+    "position": [
+      843,
+      851
+    ]
+  },
+  {
+    "text": "Bệnh dại",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "A82.0"
+    ],
+    "assertions": [],
+    "position": [
+      1367,
+      1375
+    ]
+  },
+  {
+    "text": "bệnh dại",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "A82.9"
+    ],
+    "assertions": [],
+    "position": [
+      1436,
+      1444
+    ]
+  },
+  {
+    "text": "Bệnh dại",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "A82.0"
+    ],
+    "assertions": [],
+    "position": [
+      1470,
+      1478
+    ]
+  },
+  {
+    "text": "bệnh dại",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "A82.9"
+    ],
+    "assertions": [],
+    "position": [
+      1675,
+      1683
+    ]
+  }
+]

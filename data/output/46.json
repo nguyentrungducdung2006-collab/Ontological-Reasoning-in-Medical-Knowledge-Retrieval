@@ -1,0 +1,502 @@
+[
+  {
+    "text": "khó thở",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      35,
+      42
+    ]
+  },
+  {
+    "text": "stent mạch vành",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "Z95.5"
+    ],
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      53,
+      68
+    ]
+  },
+  {
+    "text": "suy tim",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "I50.0"
+    ],
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      71,
+      78
+    ]
+  },
+  {
+    "text": "tăng huyết áp",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "I10"
+    ],
+    "assertions": [],
+    "position": [
+      82,
+      95
+    ]
+  },
+  {
+    "text": "HoHL",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "R05"
+    ],
+    "assertions": [],
+    "position": [
+      98,
+      102
+    ]
+  },
+  {
+    "text": "khó",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      190,
+      193
+    ]
+  },
+  {
+    "text": "NYHA III-IV",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [],
+    "assertions": [],
+    "position": [
+      208,
+      219
+    ]
+  },
+  {
+    "text": "mệt mỏi ",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      221,
+      229
+    ]
+  },
+  {
+    "text": "phù phổi cấp",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "J68.1"
+    ],
+    "assertions": [],
+    "position": [
+      303,
+      315
+    ]
+  },
+  {
+    "text": "suy tim",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "I50.0"
+    ],
+    "assertions": [],
+    "position": [
+      318,
+      325
+    ]
+  },
+  {
+    "text": "stent mạch vành",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "Z95.5"
+    ],
+    "assertions": [],
+    "position": [
+      329,
+      344
+    ]
+  },
+  {
+    "text": "huyết áp",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "R03.0"
+    ],
+    "assertions": [],
+    "position": [
+      352,
+      360
+    ]
+  },
+  {
+    "text": "khó thở vừa",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      393,
+      404
+    ]
+  },
+  {
+    "text": "Khí máu",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      624,
+      631
+    ]
+  },
+  {
+    "text": "Lactat",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      633,
+      639
+    ]
+  },
+  {
+    "text": "0.8",
+    "type": "KẾT_QUẢ_XÉT_NGHIỆM",
+    "position": [
+      641,
+      644
+    ]
+  },
+  {
+    "text": "32.09",
+    "type": "KẾT_QUẢ_XÉT_NGHIỆM",
+    "position": [
+      654,
+      659
+    ]
+  },
+  {
+    "text": "PO2",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      664,
+      667
+    ]
+  },
+  {
+    "text": "97.0",
+    "type": "KẾT_QUẢ_XÉT_NGHIỆM",
+    "position": [
+      669,
+      673
+    ]
+  },
+  {
+    "text": "PCO2",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      677,
+      681
+    ]
+  },
+  {
+    "text": "39",
+    "type": "KẾT_QUẢ_XÉT_NGHIỆM",
+    "position": [
+      683,
+      685
+    ]
+  },
+  {
+    "text": "7.517",
+    "type": "KẾT_QUẢ_XÉT_NGHIỆM",
+    "position": [
+      693,
+      698
+    ]
+  },
+  {
+    "text": "Định lượng Lactat",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      792,
+      809
+    ]
+  },
+  {
+    "text": "Lactic",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      817,
+      823
+    ]
+  },
+  {
+    "text": "0.8",
+    "type": "KẾT_QUẢ_XÉT_NGHIỆM",
+    "position": [
+      826,
+      829
+    ]
+  },
+  {
+    "text": "HCO3",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      833,
+      837
+    ]
+  },
+  {
+    "text": "PCO2",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      862,
+      866
+    ]
+  },
+  {
+    "text": "Siêu âm doper tim",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      887,
+      904
+    ]
+  },
+  {
+    "text": "Hở hai lá nhiều",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "I34.0"
+    ],
+    "assertions": [],
+    "position": [
+      1120,
+      1135
+    ]
+  },
+  {
+    "text": "Hở",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      1137,
+      1139
+    ]
+  },
+  {
+    "text": "chủ vừa",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [],
+    "assertions": [],
+    "position": [
+      1140,
+      1147
+    ]
+  },
+  {
+    "text": "Tăng áp lực động mạch phổi nhẹ",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "I27.0"
+    ],
+    "assertions": [],
+    "position": [
+      1149,
+      1179
+    ]
+  },
+  {
+    "text": "Phù phổi cấp",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "J68.1"
+    ],
+    "assertions": [],
+    "position": [
+      1192,
+      1204
+    ]
+  },
+  {
+    "text": "Suy tim",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "I50.0"
+    ],
+    "assertions": [],
+    "position": [
+      1207,
+      1214
+    ]
+  },
+  {
+    "text": "Tăng huyết áp",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "I10"
+    ],
+    "assertions": [],
+    "position": [
+      1235,
+      1248
+    ]
+  },
+  {
+    "text": "mệt mỏi",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      1444,
+      1451
+    ]
+  },
+  {
+    "text": "mất trí nhớ chi tiết",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      1453,
+      1473
+    ]
+  },
+  {
+    "text": "toàn thân nhiều",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [
+      "isNegated"
+    ],
+    "position": [
+      1549,
+      1564
+    ]
+  },
+  {
+    "text": "mất trí nhớ chi tiết",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [
+      "isNegated"
+    ],
+    "position": [
+      1569,
+      1589
+    ]
+  },
+  {
+    "text": "khó thở khi gắng sức",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [
+      "isNegated"
+    ],
+    "position": [
+      1591,
+      1611
+    ]
+  },
+  {
+    "text": "buồn nôn",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      1625,
+      1633
+    ]
+  },
+  {
+    "text": "nôn",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      1638,
+      1641
+    ]
+  },
+  {
+    "text": "Mệt mỏi nhiều",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      1685,
+      1698
+    ]
+  },
+  {
+    "text": "Ăn không ngon miệng",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      1705,
+      1724
+    ]
+  },
+  {
+    "text": "Ngứa da toàn thân nhiều",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      1731,
+      1754
+    ]
+  },
+  {
+    "text": "mất trí nhớ chi tiết",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      1761,
+      1781
+    ]
+  },
+  {
+    "text": "khó thở khi gắng sức",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      1788,
+      1808
+    ]
+  },
+  {
+    "text": "buồn nôn và nôn",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      1816,
+      1831
+    ]
+  },
+  {
+    "text": "Stent mạch vành",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "Z95.5"
+    ],
+    "assertions": [],
+    "position": [
+      1217,
+      1232
+    ]
+  },
+  {
+    "text": "mệt mỏi nhiều",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      1505,
+      1518
+    ]
+  },
+  {
+    "text": "ăn không ngon miệng",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      1520,
+      1539
+    ]
+  }
+]

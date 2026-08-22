@@ -1,0 +1,124 @@
+[
+  {
+    "text": "HA",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      83,
+      85
+    ]
+  },
+  {
+    "text": "160/70 mmHg",
+    "type": "KẾT_QUẢ_XÉT_NGHIỆM",
+    "position": [
+      89,
+      100
+    ]
+  },
+  {
+    "text": "170/60",
+    "type": "KẾT_QUẢ_XÉT_NGHIỆM",
+    "position": [
+      123,
+      129
+    ]
+  },
+  {
+    "text": "150/60",
+    "type": "KẾT_QUẢ_XÉT_NGHIỆM",
+    "position": [
+      159,
+      165
+    ]
+  },
+  {
+    "text": "đo HA điện tử",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      240,
+      253
+    ]
+  },
+  {
+    "text": "HA nhịp tim",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      391,
+      402
+    ]
+  },
+  {
+    "text": "tăng HA thật sự",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "E34.4"
+    ],
+    "assertions": [
+      "isNegated"
+    ],
+    "position": [
+      692,
+      707
+    ]
+  },
+  {
+    "text": "Suy thận mạn giai đoạn V",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "N18.5"
+    ],
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      910,
+      934
+    ]
+  },
+  {
+    "text": "tăng huyết áp",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "I10"
+    ],
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      956,
+      969
+    ]
+  },
+  {
+    "text": "u ác của tuyến tiền liệt",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "C61"
+    ],
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      976,
+      1000
+    ]
+  },
+  {
+    "text": "mệt mỏi",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      1249,
+      1256
+    ]
+  },
+  {
+    "text": "mất trí nhớ",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      1258,
+      1269
+    ]
+  }
+]

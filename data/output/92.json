@@ -1,0 +1,353 @@
+[
+  {
+    "text": "viêm tủy xương mãn tính",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "M86.3"
+    ],
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      18,
+      41
+    ]
+  },
+  {
+    "text": "bàng quang thần kinh",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "N31.0"
+    ],
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      45,
+      65
+    ]
+  },
+  {
+    "text": "nhiễm khuẩn đường tiết niệu",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "N39.0"
+    ],
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      163,
+      190
+    ]
+  },
+  {
+    "text": "bactrim",
+    "type": "THUỐC",
+    "candidates": [
+      "151399"
+    ],
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      321,
+      328
+    ]
+  },
+  {
+    "text": "đường tiết niệu",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "N39.0"
+    ],
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      353,
+      368
+    ]
+  },
+  {
+    "text": "sốt cao",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      407,
+      414
+    ]
+  },
+  {
+    "text": "nhiễm trùng huyết",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "A41.9"
+    ],
+    "assertions": [],
+    "position": [
+      497,
+      514
+    ]
+  },
+  {
+    "text": "kháng sinh",
+    "type": "THUỐC",
+    "candidates": [],
+    "assertions": [],
+    "position": [
+      529,
+      539
+    ]
+  },
+  {
+    "text": "vancozosynbactrim",
+    "type": "THUỐC",
+    "candidates": [],
+    "assertions": [],
+    "position": [
+      541,
+      558
+    ]
+  },
+  {
+    "text": "viêm tuỷ xương",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "M86.8"
+    ],
+    "assertions": [],
+    "position": [
+      575,
+      589
+    ]
+  },
+  {
+    "text": "zosyn",
+    "type": "THUỐC",
+    "candidates": [
+      "74170"
+    ],
+    "assertions": [],
+    "position": [
+      604,
+      609
+    ]
+  },
+  {
+    "text": "viêm tủy xương mãn tính",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "M86.3"
+    ],
+    "assertions": [],
+    "position": [
+      655,
+      678
+    ]
+  },
+  {
+    "text": "sốt cao",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      822,
+      829
+    ]
+  },
+  {
+    "text": "Cảm giác khát nước",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      896,
+      914
+    ]
+  },
+  {
+    "text": "Đau bụng,",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      970,
+      979
+    ]
+  },
+  {
+    "text": "đau hông từng cơn-",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      980,
+      998
+    ]
+  },
+  {
+    "text": "Hạ huyết áp",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "I95.9"
+    ],
+    "assertions": [],
+    "position": [
+      999,
+      1010
+    ]
+  },
+  {
+    "text": "Mạch nhanh",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "R00.0"
+    ],
+    "assertions": [],
+    "position": [
+      1011,
+      1021
+    ]
+  },
+  {
+    "text": "Tăng sản tuyến bã nhờn",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "L72.2"
+    ],
+    "assertions": [],
+    "position": [
+      1083,
+      1105
+    ]
+  },
+  {
+    "text": "Xquang ngực thẳng",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      1108,
+      1125
+    ]
+  },
+  {
+    "text": "svo2",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      1162,
+      1166
+    ]
+  },
+  {
+    "text": "82",
+    "type": "KẾT_QUẢ_XÉT_NGHIỆM",
+    "position": [
+      1170,
+      1172
+    ]
+  },
+  {
+    "text": "đo cvp",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      1209,
+      1215
+    ]
+  },
+  {
+    "text": "6",
+    "type": "KẾT_QUẢ_XÉT_NGHIỆM",
+    "position": [
+      1219,
+      1220
+    ]
+  },
+  {
+    "text": "nhiễm trùng huyết",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "A41.9"
+    ],
+    "assertions": [],
+    "position": [
+      1232,
+      1249
+    ]
+  },
+  {
+    "text": "viêm tủy xương mãn tính",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "M86.3"
+    ],
+    "assertions": [],
+    "position": [
+      1271,
+      1294
+    ]
+  },
+  {
+    "text": "Cefepim",
+    "type": "THUỐC",
+    "candidates": [
+      "20481"
+    ],
+    "assertions": [],
+    "position": [
+      1354,
+      1361
+    ]
+  },
+  {
+    "text": "Vancomycin",
+    "type": "THUỐC",
+    "candidates": [
+      "11124"
+    ],
+    "assertions": [],
+    "position": [
+      1365,
+      1375
+    ]
+  },
+  {
+    "text": "kháng sinh",
+    "type": "THUỐC",
+    "candidates": [],
+    "assertions": [],
+    "position": [
+      632,
+      642
+    ]
+  },
+  {
+    "text": "kháng sinh",
+    "type": "THUỐC",
+    "candidates": [],
+    "assertions": [
+      "isNegated"
+    ],
+    "position": [
+      746,
+      756
+    ]
+  },
+  {
+    "text": "Kháng sinh",
+    "type": "THUỐC",
+    "candidates": [],
+    "assertions": [],
+    "position": [
+      1343,
+      1353
+    ]
+  },
+  {
+    "text": "hạ huyết áp",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "I95.9"
+    ],
+    "assertions": [],
+    "position": [
+      466,
+      477
+    ]
+  }
+]

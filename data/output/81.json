@@ -1,0 +1,77 @@
+[
+  {
+    "text": "thrombophilia",
+    "type": "THUỐC",
+    "candidates": [],
+    "assertions": [],
+    "position": [
+      208,
+      221
+    ]
+  },
+  {
+    "text": "Thrombophilia",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "M31.1"
+    ],
+    "assertions": [],
+    "position": [
+      784,
+      797
+    ]
+  },
+  {
+    "text": "tăng đông máu",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "D68.5"
+    ],
+    "assertions": [],
+    "position": [
+      881,
+      894
+    ]
+  },
+  {
+    "text": "tiền",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [],
+    "assertions": [],
+    "position": [
+      998,
+      1002
+    ]
+  },
+  {
+    "text": "chảy máu khó cầm",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      1195,
+      1211
+    ]
+  },
+  {
+    "text": "cục máu đông",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "O90.2"
+    ],
+    "assertions": [],
+    "position": [
+      1432,
+      1444
+    ]
+  },
+  {
+    "text": "thrombophilia",
+    "type": "THUỐC",
+    "candidates": [],
+    "assertions": [],
+    "position": [
+      364,
+      377
+    ]
+  }
+]

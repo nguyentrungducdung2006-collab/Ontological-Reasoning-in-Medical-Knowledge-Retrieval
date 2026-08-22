@@ -1,0 +1,239 @@
+[
+  {
+    "text": "đau ngực",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      34,
+      42
+    ]
+  },
+  {
+    "text": "đau ngực",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      112,
+      120
+    ]
+  },
+  {
+    "text": "T âm ỉ",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      121,
+      127
+    ]
+  },
+  {
+    "text": "Đau ngực",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      240,
+      248
+    ]
+  },
+  {
+    "text": "RRPN",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      352,
+      356
+    ]
+  },
+  {
+    "text": "HA",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      383,
+      385
+    ]
+  },
+  {
+    "text": "110/ 70 mmHg",
+    "type": "KẾT_QUẢ_XÉT_NGHIỆM",
+    "position": [
+      387,
+      399
+    ]
+  },
+  {
+    "text": "prothrombin",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      465,
+      476
+    ]
+  },
+  {
+    "text": "Định lượng Troponin Ths",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      560,
+      583
+    ]
+  },
+  {
+    "text": "Đo hoạt độ",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      586,
+      596
+    ]
+  },
+  {
+    "text": "AST",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      597,
+      600
+    ]
+  },
+  {
+    "text": "Định lượng",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      631,
+      641
+    ]
+  },
+  {
+    "text": "Điện giải đồ",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      660,
+      672
+    ]
+  },
+  {
+    "text": "Định ",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      686,
+      691
+    ]
+  },
+  {
+    "text": "Glucose",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      698,
+      705
+    ]
+  },
+  {
+    "text": "Định lượng NT -",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      707,
+      722
+    ]
+  },
+  {
+    "text": "proBNP",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      723,
+      729
+    ]
+  },
+  {
+    "text": "ProBNP",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      733,
+      739
+    ]
+  },
+  {
+    "text": "Tổng phân tích",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      742,
+      756
+    ]
+  },
+  {
+    "text": "Siêu âm",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      801,
+      808
+    ]
+  },
+  {
+    "text": "Siêu âm Doppler tim",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      811,
+      830
+    ]
+  },
+  {
+    "text": "Cơn đau thắt ngực không ổn định-bệnh",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      900,
+      936
+    ]
+  },
+  {
+    "text": "tăng HA vô căn",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "I10"
+    ],
+    "assertions": [
+      "isNegated"
+    ],
+    "position": [
+      937,
+      951
+    ]
+  },
+  {
+    "text": "đau ngực",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      163,
+      171
+    ]
+  },
+  {
+    "text": "T âm ỉ",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      249,
+      255
+    ]
+  },
+  {
+    "text": "Prothrombin",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      482,
+      493
+    ]
+  },
+  {
+    "text": "Prothrombin",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      527,
+      538
+    ]
+  },
+  {
+    "text": "Đo hoạt độ",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      609,
+      619
+    ]
+  }
+]

@@ -1,0 +1,262 @@
+[
+  {
+    "text": "đau bao tử",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [
+      "isFamily"
+    ],
+    "position": [
+      113,
+      123
+    ]
+  },
+  {
+    "text": "đau bụng râm ran",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      1030,
+      1046
+    ]
+  },
+  {
+    "text": "sỏi thận",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "N20.0"
+    ],
+    "assertions": [],
+    "position": [
+      1455,
+      1463
+    ]
+  },
+  {
+    "text": "viêm bao tử",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [],
+    "assertions": [
+      "isNegated"
+    ],
+    "position": [
+      1517,
+      1528
+    ]
+  },
+  {
+    "text": "Aquima",
+    "type": "THUỐC",
+    "candidates": [],
+    "assertions": [],
+    "position": [
+      2032,
+      2038
+    ]
+  },
+  {
+    "text": "nhôm",
+    "type": "THUỐC",
+    "candidates": [],
+    "assertions": [],
+    "position": [
+      2040,
+      2044
+    ]
+  },
+  {
+    "text": "magie",
+    "type": "THUỐC",
+    "candidates": [
+      "285140"
+    ],
+    "assertions": [],
+    "position": [
+      2055,
+      2060
+    ]
+  },
+  {
+    "text": "Simenic",
+    "type": "THUỐC",
+    "candidates": [],
+    "assertions": [],
+    "position": [
+      2085,
+      2092
+    ]
+  },
+  {
+    "text": "Alverin citrate 40mg",
+    "type": "THUỐC",
+    "candidates": [
+      "71767"
+    ],
+    "assertions": [],
+    "position": [
+      2094,
+      2114
+    ]
+  },
+  {
+    "text": "Simethicon 100mg",
+    "type": "THUỐC",
+    "candidates": [
+      "433907"
+    ],
+    "assertions": [],
+    "position": [
+      2118,
+      2134
+    ]
+  },
+  {
+    "text": "Pimperam",
+    "type": "THUỐC",
+    "candidates": [
+      "71504"
+    ],
+    "assertions": [],
+    "position": [
+      2135,
+      2143
+    ]
+  },
+  {
+    "text": "Nhôm hydroxid",
+    "type": "THUỐC",
+    "candidates": [
+      "1910"
+    ],
+    "assertions": [],
+    "position": [
+      2249,
+      2262
+    ]
+  },
+  {
+    "text": "magie hydroxid",
+    "type": "THUỐC",
+    "candidates": [
+      "1910"
+    ],
+    "assertions": [],
+    "position": [
+      2266,
+      2280
+    ]
+  },
+  {
+    "text": "**********",
+    "type": "THUỐC",
+    "candidates": [],
+    "assertions": [
+      "isNegated"
+    ],
+    "position": [
+      2475,
+      2485
+    ]
+  },
+  {
+    "text": "đại tràng giãn",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      2703,
+      2717
+    ]
+  },
+  {
+    "text": "xét nghiệm máu",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      2790,
+      2804
+    ]
+  },
+  {
+    "text": "tăng bạch cầuNgày",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "D71"
+    ],
+    "assertions": [],
+    "position": [
+      2808,
+      2825
+    ]
+  },
+  {
+    "text": "chụp CT",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      2860,
+      2867
+    ]
+  },
+  {
+    "text": "lơ mơ",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      2980,
+      2985
+    ]
+  },
+  {
+    "text": "**********",
+    "type": "THUỐC",
+    "candidates": [],
+    "assertions": [
+      "isNegated"
+    ],
+    "position": [
+      1812,
+      1822
+    ]
+  },
+  {
+    "text": "**********",
+    "type": "THUỐC",
+    "candidates": [],
+    "assertions": [
+      "isNegated"
+    ],
+    "position": [
+      1833,
+      1843
+    ]
+  },
+  {
+    "text": "**********",
+    "type": "THUỐC",
+    "candidates": [],
+    "assertions": [
+      "isNegated"
+    ],
+    "position": [
+      1853,
+      1863
+    ]
+  },
+  {
+    "text": "**********",
+    "type": "THUỐC",
+    "candidates": [],
+    "assertions": [],
+    "position": [
+      2073,
+      2083
+    ]
+  },
+  {
+    "text": "**********",
+    "type": "THUỐC",
+    "candidates": [],
+    "assertions": [],
+    "position": [
+      2588,
+      2598
+    ]
+  }
+]

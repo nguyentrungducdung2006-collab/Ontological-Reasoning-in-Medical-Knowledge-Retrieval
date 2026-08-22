@@ -1,0 +1,253 @@
+[
+  {
+    "text": "viêm phổi hoại tử",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "J85.0"
+    ],
+    "assertions": [],
+    "position": [
+      20,
+      37
+    ]
+  },
+  {
+    "text": "phổi",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "J81"
+    ],
+    "assertions": [],
+    "position": [
+      122,
+      126
+    ]
+  },
+  {
+    "text": "VP",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      135,
+      137
+    ]
+  },
+  {
+    "text": "VPHT",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      141,
+      145
+    ]
+  },
+  {
+    "text": "Viêm phổi",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [],
+    "assertions": [],
+    "position": [
+      391,
+      400
+    ]
+  },
+  {
+    "text": "hoại tử nhu mô phổi",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "J85.0"
+    ],
+    "assertions": [
+      "isNegated"
+    ],
+    "position": [
+      551,
+      570
+    ]
+  },
+  {
+    "text": "Viêm phổi hoại tử",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "J85.0"
+    ],
+    "assertions": [],
+    "position": [
+      572,
+      589
+    ]
+  },
+  {
+    "text": "áp-xe nhỏ",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "K75.0"
+    ],
+    "assertions": [],
+    "position": [
+      660,
+      669
+    ]
+  },
+  {
+    "text": "Áp xe phổi",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "J85.2"
+    ],
+    "assertions": [],
+    "position": [
+      748,
+      758
+    ]
+  },
+  {
+    "text": "đau đầu",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      1488,
+      1495
+    ]
+  },
+  {
+    "text": "đau đầu",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      1538,
+      1545
+    ]
+  },
+  {
+    "text": "nhìn mờ ở cả hai mắt",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      1560,
+      1580
+    ]
+  },
+  {
+    "text": "nhìn mờ",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      1670,
+      1677
+    ]
+  },
+  {
+    "text": "đau đầu",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      1741,
+      1748
+    ]
+  },
+  {
+    "text": "phù gai thị",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "H47.1"
+    ],
+    "assertions": [],
+    "position": [
+      1909,
+      1920
+    ]
+  },
+  {
+    "text": "Phù gai",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      1999,
+      2006
+    ]
+  },
+  {
+    "text": "thị",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "H53.1"
+    ],
+    "assertions": [],
+    "position": [
+      2007,
+      2010
+    ]
+  },
+  {
+    "text": "Tăng nhãn áp",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "H44.4"
+    ],
+    "assertions": [],
+    "position": [
+      2114,
+      2126
+    ]
+  },
+  {
+    "text": "chụp cắt lớp vi tính (ct) đầu",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      2134,
+      2163
+    ]
+  },
+  {
+    "text": "áp-xe phổi",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "A06.5†"
+    ],
+    "assertions": [],
+    "position": [
+      2255,
+      2265
+    ]
+  },
+  {
+    "text": "viêm phổi",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [],
+    "assertions": [],
+    "position": [
+      68,
+      77
+    ]
+  },
+  {
+    "text": "Viêm phổi",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [],
+    "assertions": [],
+    "position": [
+      211,
+      220
+    ]
+  },
+  {
+    "text": "áp xe phổi",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "J85.2"
+    ],
+    "assertions": [],
+    "position": [
+      1143,
+      1153
+    ]
+  },
+  {
+    "text": "đau đầu",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      1621,
+      1628
+    ]
+  }
+]

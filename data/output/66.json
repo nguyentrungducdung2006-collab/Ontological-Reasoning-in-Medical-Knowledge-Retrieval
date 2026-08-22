@@ -1,0 +1,228 @@
+[
+  {
+    "text": "3b b1",
+    "type": "THUỐC",
+    "candidates": [
+      "313323"
+    ],
+    "assertions": [],
+    "position": [
+      161,
+      166
+    ]
+  },
+  {
+    "text": "b12",
+    "type": "THUỐC",
+    "candidates": [
+      "371650"
+    ],
+    "assertions": [],
+    "position": [
+      170,
+      173
+    ]
+  },
+  {
+    "text": "Vitamin B12",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      390,
+      401
+    ]
+  },
+  {
+    "text": "B12",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "D51.9"
+    ],
+    "assertions": [],
+    "position": [
+      655,
+      658
+    ]
+  },
+  {
+    "text": "B12",
+    "type": "THUỐC",
+    "candidates": [
+      "371650"
+    ],
+    "assertions": [
+      "isNegated"
+    ],
+    "position": [
+      1004,
+      1007
+    ]
+  },
+  {
+    "text": "u nang tuyến vú",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "N60.0"
+    ],
+    "assertions": [],
+    "position": [
+      1022,
+      1037
+    ]
+  },
+  {
+    "text": "u xơ",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "N60.2"
+    ],
+    "assertions": [],
+    "position": [
+      1039,
+      1043
+    ]
+  },
+  {
+    "text": "thiếu máu",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "D64.9"
+    ],
+    "assertions": [],
+    "position": [
+      1254,
+      1263
+    ]
+  },
+  {
+    "text": "u xơ tuyến vú",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "N60.2"
+    ],
+    "assertions": [],
+    "position": [
+      1269,
+      1282
+    ]
+  },
+  {
+    "text": "u nang tuyến vú",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "N60.0"
+    ],
+    "assertions": [],
+    "position": [
+      1284,
+      1299
+    ]
+  },
+  {
+    "text": "Estrogen",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      1369,
+      1377
+    ]
+  },
+  {
+    "text": "chụp x-quang ngực",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      1421,
+      1438
+    ]
+  },
+  {
+    "text": "tràn dịch màng phổi",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "J90"
+    ],
+    "assertions": [],
+    "position": [
+      1470,
+      1489
+    ]
+  },
+  {
+    "text": "vitamin b12",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      237,
+      248
+    ]
+  },
+  {
+    "text": "u nang tuyến vú",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "N60.0"
+    ],
+    "assertions": [],
+    "position": [
+      111,
+      126
+    ]
+  },
+  {
+    "text": "u nang tuyến vú",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "N60.0"
+    ],
+    "assertions": [],
+    "position": [
+      1151,
+      1166
+    ]
+  },
+  {
+    "text": "u nang tuyến vú",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "N60.0"
+    ],
+    "assertions": [],
+    "position": [
+      1546,
+      1561
+    ]
+  },
+  {
+    "text": "u xơ tuyến vú",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "N60.2"
+    ],
+    "assertions": [],
+    "position": [
+      93,
+      106
+    ]
+  },
+  {
+    "text": "u xơ tuyến vú",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "N60.2"
+    ],
+    "assertions": [],
+    "position": [
+      1168,
+      1181
+    ]
+  },
+  {
+    "text": "u xơ tuyến vú",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "N60.2"
+    ],
+    "assertions": [],
+    "position": [
+      1531,
+      1544
+    ]
+  }
+]

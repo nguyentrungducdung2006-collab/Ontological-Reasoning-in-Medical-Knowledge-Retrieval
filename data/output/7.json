@@ -1,0 +1,162 @@
+[
+  {
+    "text": "đau bao tử",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [
+      "isFamily"
+    ],
+    "position": [
+      113,
+      123
+    ]
+  },
+  {
+    "text": "đau bụng râm ran",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      1030,
+      1046
+    ]
+  },
+  {
+    "text": "sỏi thận",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "N20.0"
+    ],
+    "assertions": [],
+    "position": [
+      1455,
+      1463
+    ]
+  },
+  {
+    "text": "viêm bao tử",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [],
+    "assertions": [
+      "isNegated"
+    ],
+    "position": [
+      1517,
+      1528
+    ]
+  },
+  {
+    "text": "Aquima",
+    "type": "THUỐC",
+    "candidates": [],
+    "assertions": [],
+    "position": [
+      2032,
+      2038
+    ]
+  },
+  {
+    "text": "nhôm",
+    "type": "THUỐC",
+    "candidates": [],
+    "assertions": [],
+    "position": [
+      2040,
+      2044
+    ]
+  },
+  {
+    "text": "magie",
+    "type": "THUỐC",
+    "candidates": [
+      "285140"
+    ],
+    "assertions": [],
+    "position": [
+      2055,
+      2060
+    ]
+  },
+  {
+    "text": "Simenic",
+    "type": "THUỐC",
+    "candidates": [],
+    "assertions": [],
+    "position": [
+      2085,
+      2092
+    ]
+  },
+  {
+    "text": "Alverin citrate 40mg",
+    "type": "THUỐC",
+    "candidates": [
+      "71767"
+    ],
+    "assertions": [],
+    "position": [
+      2094,
+      2114
+    ]
+  },
+  {
+    "text": "Simethicon 100mg",
+    "type": "THUỐC",
+    "candidates": [
+      "433907"
+    ],
+    "assertions": [],
+    "position": [
+      2118,
+      2134
+    ]
+  },
+  {
+    "text": "Pimperam",
+    "type": "THUỐC",
+    "candidates": [
+      "71504"
+    ],
+    "assertions": [],
+    "position": [
+      2135,
+      2143
+    ]
+  },
+  {
+    "text": "Nhôm hydroxid",
+    "type": "THUỐC",
+    "candidates": [
+      "1910"
+    ],
+    "assertions": [],
+    "position": [
+      2249,
+      2262
+    ]
+  },
+  {
+    "text": "magie hydroxid",
+    "type": "THUỐC",
+    "candidates": [
+      "1910"
+    ],
+    "assertions": [],
+    "position": [
+      2266,
+      2280
+    ]
+  },
+  {
+    "text": "viêm dạ dày",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "K29.7"
+    ],
+    "assertions": [
+      "isNegated"
+    ],
+    "position": [
+      3167,
+      3178
+    ]
+  }
+]

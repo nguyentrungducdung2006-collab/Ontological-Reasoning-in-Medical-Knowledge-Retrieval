@@ -1,0 +1,44 @@
+[
+  {
+    "text": "Nấm bẹn",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "B35.6"
+    ],
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      114,
+      121
+    ]
+  },
+  {
+    "text": "nấm bẹn",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "B35.6"
+    ],
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      385,
+      392
+    ]
+  },
+  {
+    "text": "nấm bẹn",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "B35.6"
+    ],
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      585,
+      592
+    ]
+  }
+]

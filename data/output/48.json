@@ -1,0 +1,42 @@
+[
+  {
+    "text": "đo âm tai",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      213,
+      222
+    ]
+  },
+  {
+    "text": "dị tật thiểu sản",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "Q06.1"
+    ],
+    "assertions": [],
+    "position": [
+      1042,
+      1058
+    ]
+  },
+  {
+    "text": "ống tai",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "H61.3"
+    ],
+    "assertions": [],
+    "position": [
+      1075,
+      1082
+    ]
+  },
+  {
+    "text": "đo thính lực",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      1647,
+      1659
+    ]
+  }
+]

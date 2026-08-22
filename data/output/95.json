@@ -1,0 +1,215 @@
+[
+  {
+    "text": "bệnh",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [],
+    "assertions": [],
+    "position": [
+      64,
+      68
+    ]
+  },
+  {
+    "text": "gút",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "M10.0"
+    ],
+    "assertions": [],
+    "position": [
+      69,
+      72
+    ]
+  },
+  {
+    "text": "bệnhgout",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "M10.2"
+    ],
+    "assertions": [],
+    "position": [
+      396,
+      404
+    ]
+  },
+  {
+    "text": "hạt tophi",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "M06.3"
+    ],
+    "assertions": [
+      "isNegated"
+    ],
+    "position": [
+      508,
+      517
+    ]
+  },
+  {
+    "text": "gout",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [],
+    "assertions": [
+      "isNegated"
+    ],
+    "position": [
+      529,
+      533
+    ]
+  },
+  {
+    "text": "gout",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [],
+    "assertions": [],
+    "position": [
+      1076,
+      1080
+    ]
+  },
+  {
+    "text": "đái tháo đường",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "E11.9"
+    ],
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      1165,
+      1179
+    ]
+  },
+  {
+    "text": "tăng huyết áp",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "I10"
+    ],
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      1186,
+      1199
+    ]
+  },
+  {
+    "text": "ngưng thở khi ngủ do",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "G47.3"
+    ],
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      1220,
+      1240
+    ]
+  },
+  {
+    "text": "tylenol",
+    "type": "THUỐC",
+    "candidates": [
+      "202433"
+    ],
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      1287,
+      1294
+    ]
+  },
+  {
+    "text": "mucinex d",
+    "type": "THUỐC",
+    "candidates": [
+      "2388175"
+    ],
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      1301,
+      1310
+    ]
+  },
+  {
+    "text": "tiêu chảy",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      1330,
+      1339
+    ]
+  },
+  {
+    "text": "hạt tophi",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "M06.3"
+    ],
+    "assertions": [],
+    "position": [
+      558,
+      567
+    ]
+  },
+  {
+    "text": "hạt tophi",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "M06.3"
+    ],
+    "assertions": [],
+    "position": [
+      588,
+      597
+    ]
+  },
+  {
+    "text": "hạt tophi",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "M06.3"
+    ],
+    "assertions": [],
+    "position": [
+      764,
+      773
+    ]
+  },
+  {
+    "text": "hạt tophi",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "M06.3"
+    ],
+    "assertions": [
+      "isNegated"
+    ],
+    "position": [
+      908,
+      917
+    ]
+  },
+  {
+    "text": "hạt tophi",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "M06.3"
+    ],
+    "assertions": [],
+    "position": [
+      1039,
+      1048
+    ]
+  }
+]

@@ -1,0 +1,668 @@
+[
+  {
+    "text": "Thiếu men G6PD",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "D55.0"
+    ],
+    "assertions": [],
+    "position": [
+      27,
+      41
+    ]
+  },
+  {
+    "text": "đột biến gen G6PD",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [],
+    "assertions": [],
+    "position": [
+      381,
+      398
+    ]
+  },
+  {
+    "text": "G6PD",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      663,
+      667
+    ]
+  },
+  {
+    "text": "thiếu men G6PD",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "D55.0"
+    ],
+    "assertions": [],
+    "position": [
+      1019,
+      1033
+    ]
+  },
+  {
+    "text": "xét nghiệm thiếu men G6PD",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      1126,
+      1151
+    ]
+  },
+  {
+    "text": "Sốt cao",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      1632,
+      1639
+    ]
+  },
+  {
+    "text": "Tim đập nhanh",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      1669,
+      1682
+    ]
+  },
+  {
+    "text": "khó thở",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      1684,
+      1691
+    ]
+  },
+  {
+    "text": "Vàng da",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      1695,
+      1702
+    ]
+  },
+  {
+    "text": "vàng mắt",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      1704,
+      1712
+    ]
+  },
+  {
+    "text": "xét nghiệm máu",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      1727,
+      1741
+    ]
+  },
+  {
+    "text": "suy thận cấp",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "N17.9"
+    ],
+    "assertions": [],
+    "position": [
+      1861,
+      1873
+    ]
+  },
+  {
+    "text": "Thiếu men G6PD",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "D55.0"
+    ],
+    "assertions": [],
+    "position": [
+      2276,
+      2290
+    ]
+  },
+  {
+    "text": "thiếu máu tan huyết",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "D59.9"
+    ],
+    "assertions": [],
+    "position": [
+      2464,
+      2483
+    ]
+  },
+  {
+    "text": "vàng da",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      2501,
+      2508
+    ]
+  },
+  {
+    "text": "thiếu men G6PD",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "D55.0"
+    ],
+    "assertions": [],
+    "position": [
+      2517,
+      2531
+    ]
+  },
+  {
+    "text": "Bại não",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      2581,
+      2588
+    ]
+  },
+  {
+    "text": "Chậm phát triển trí tuệ",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      2592,
+      2615
+    ]
+  },
+  {
+    "text": "Rối loạn vận động",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      2619,
+      2636
+    ]
+  },
+  {
+    "text": "thiếu men G6PD",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "D55.0"
+    ],
+    "assertions": [],
+    "position": [
+      2864,
+      2878
+    ]
+  },
+  {
+    "text": "thiếu men G6PD",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "D55.0"
+    ],
+    "assertions": [
+      "isNegated"
+    ],
+    "position": [
+      3079,
+      3093
+    ]
+  },
+  {
+    "text": "Thuốc",
+    "type": "THUỐC",
+    "candidates": [],
+    "assertions": [],
+    "position": [
+      3523,
+      3528
+    ]
+  },
+  {
+    "text": "Vitamin K",
+    "type": "THUỐC",
+    "candidates": [
+      "11258"
+    ],
+    "assertions": [],
+    "position": [
+      3583,
+      3592
+    ]
+  },
+  {
+    "text": "băng phiến",
+    "type": "THUỐC",
+    "candidates": [
+      "723574"
+    ],
+    "assertions": [],
+    "position": [
+      3684,
+      3694
+    ]
+  },
+  {
+    "text": "long não",
+    "type": "THUỐC",
+    "candidates": [
+      "218069"
+    ],
+    "assertions": [],
+    "position": [
+      3696,
+      3704
+    ]
+  },
+  {
+    "text": "tan huyết",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "R70.1"
+    ],
+    "assertions": [
+      "isNegated"
+    ],
+    "position": [
+      3819,
+      3828
+    ]
+  },
+  {
+    "text": "thiếu men G6PD",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "D55.0"
+    ],
+    "assertions": [],
+    "position": [
+      3880,
+      3894
+    ]
+  },
+  {
+    "text": "men G6PD",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "D55.0"
+    ],
+    "assertions": [],
+    "position": [
+      4192,
+      4200
+    ]
+  },
+  {
+    "text": "xét nghiệm sàng lọc",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      4245,
+      4264
+    ]
+  },
+  {
+    "text": "THIẾU MEN G6PD",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "D55.0"
+    ],
+    "assertions": [],
+    "position": [
+      0,
+      14
+    ]
+  },
+  {
+    "text": "Thiếu men G6PD",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "D55.0"
+    ],
+    "assertions": [],
+    "position": [
+      55,
+      69
+    ]
+  },
+  {
+    "text": "thiếu men G6PD",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "D55.0"
+    ],
+    "assertions": [],
+    "position": [
+      1229,
+      1243
+    ]
+  },
+  {
+    "text": "thiếu men G6PD",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "D55.0"
+    ],
+    "assertions": [
+      "isNegated",
+      "isFamily"
+    ],
+    "position": [
+      1371,
+      1385
+    ]
+  },
+  {
+    "text": "thiếu men G6PD",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "D55.0"
+    ],
+    "assertions": [],
+    "position": [
+      1497,
+      1511
+    ]
+  },
+  {
+    "text": "thiếu men G6PD",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "D55.0"
+    ],
+    "assertions": [],
+    "position": [
+      3268,
+      3282
+    ]
+  },
+  {
+    "text": "thiếu men G6PD",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "D55.0"
+    ],
+    "assertions": [],
+    "position": [
+      3317,
+      3331
+    ]
+  },
+  {
+    "text": "thiếu men G6PD",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "D55.0"
+    ],
+    "assertions": [],
+    "position": [
+      4229,
+      4243
+    ]
+  },
+  {
+    "text": "vàng da",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      1832,
+      1839
+    ]
+  },
+  {
+    "text": "vàng da",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      1904,
+      1911
+    ]
+  },
+  {
+    "text": "vàng da",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [
+      "isNegated"
+    ],
+    "position": [
+      2728,
+      2735
+    ]
+  },
+  {
+    "text": "vàng mắt",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      1840,
+      1848
+    ]
+  },
+  {
+    "text": "thiếu máu tan huyết",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "D59.9"
+    ],
+    "assertions": [
+      "isNegated"
+    ],
+    "position": [
+      2696,
+      2715
+    ]
+  },
+  {
+    "text": "bại não",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      1995,
+      2002
+    ]
+  },
+  {
+    "text": "chậm phát triển trí tuệ",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      2004,
+      2027
+    ]
+  },
+  {
+    "text": "thuốc",
+    "type": "THUỐC",
+    "candidates": [],
+    "assertions": [],
+    "position": [
+      943,
+      948
+    ]
+  },
+  {
+    "text": "thuốc",
+    "type": "THUỐC",
+    "candidates": [],
+    "assertions": [],
+    "position": [
+      1539,
+      1544
+    ]
+  },
+  {
+    "text": "thuốc",
+    "type": "THUỐC",
+    "candidates": [],
+    "assertions": [],
+    "position": [
+      3006,
+      3011
+    ]
+  },
+  {
+    "text": "Thuốc",
+    "type": "THUỐC",
+    "candidates": [],
+    "assertions": [],
+    "position": [
+      3427,
+      3432
+    ]
+  },
+  {
+    "text": "thuốc",
+    "type": "THUỐC",
+    "candidates": [],
+    "assertions": [
+      "isNegated"
+    ],
+    "position": [
+      3774,
+      3779
+    ]
+  },
+  {
+    "text": "thuốc",
+    "type": "THUỐC",
+    "candidates": [],
+    "assertions": [],
+    "position": [
+      3982,
+      3987
+    ]
+  },
+  {
+    "text": "thuốc",
+    "type": "THUỐC",
+    "candidates": [],
+    "assertions": [],
+    "position": [
+      3993,
+      3998
+    ]
+  },
+  {
+    "text": "thuốc",
+    "type": "THUỐC",
+    "candidates": [],
+    "assertions": [
+      "isNegated"
+    ],
+    "position": [
+      4128,
+      4133
+    ]
+  },
+  {
+    "text": "băng phiến",
+    "type": "THUỐC",
+    "candidates": [
+      "723574"
+    ],
+    "assertions": [
+      "isNegated"
+    ],
+    "position": [
+      3927,
+      3937
+    ]
+  },
+  {
+    "text": "long não",
+    "type": "THUỐC",
+    "candidates": [
+      "218069"
+    ],
+    "assertions": [
+      "isNegated"
+    ],
+    "position": [
+      3917,
+      3925
+    ]
+  },
+  {
+    "text": "tan huyết",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "R70.1"
+    ],
+    "assertions": [],
+    "position": [
+      1771,
+      1780
+    ]
+  },
+  {
+    "text": "tan huyết",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "R70.1"
+    ],
+    "assertions": [],
+    "position": [
+      2126,
+      2135
+    ]
+  },
+  {
+    "text": "tan huyết",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "R70.1"
+    ],
+    "assertions": [],
+    "position": [
+      2983,
+      2992
+    ]
+  },
+  {
+    "text": "men G6PD",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "D55.0"
+    ],
+    "assertions": [],
+    "position": [
+      558,
+      566
+    ]
+  },
+  {
+    "text": "Men G6PD",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "D55.0"
+    ],
+    "assertions": [],
+    "position": [
+      757,
+      765
+    ]
+  },
+  {
+    "text": "Men G6PD",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "D55.0"
+    ],
+    "assertions": [],
+    "position": [
+      2312,
+      2320
+    ]
+  },
+  {
+    "text": "xét nghiệm sàng lọc",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      4368,
+      4387
+    ]
+  }
+]

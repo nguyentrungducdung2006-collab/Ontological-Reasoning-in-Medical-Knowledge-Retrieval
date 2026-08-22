@@ -1,0 +1,302 @@
+[
+  {
+    "text": "viêm tủy xương",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "M86.8"
+    ],
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      52,
+      66
+    ]
+  },
+  {
+    "text": "bàng quang thần kinh",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "N31.0"
+    ],
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      70,
+      90
+    ]
+  },
+  {
+    "text": "liệt",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      105,
+      109
+    ]
+  },
+  {
+    "text": "hai chi dưới",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [],
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      110,
+      122
+    ]
+  },
+  {
+    "text": "biến đổi ý thức",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      166,
+      181
+    ]
+  },
+  {
+    "text": "hạ thân nhiệt",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      191,
+      204
+    ]
+  },
+  {
+    "text": "hạ huyết áp",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      208,
+      219
+    ]
+  },
+  {
+    "text": "biến đổi ý thức",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      378,
+      393
+    ]
+  },
+  {
+    "text": "hạ",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      395,
+      397
+    ]
+  },
+  {
+    "text": "biến đổi ý thức",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      484,
+      499
+    ]
+  },
+  {
+    "text": "hạ thân nhiệt",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      506,
+      519
+    ]
+  },
+  {
+    "text": "Khó thở khi nằm đầu bằng",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      520,
+      544
+    ]
+  },
+  {
+    "text": "SpO2",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      546,
+      550
+    ]
+  },
+  {
+    "text": "99%",
+    "type": "KẾT_QUẢ_XÉT_NGHIỆM",
+    "position": [
+      551,
+      554
+    ]
+  },
+  {
+    "text": "khí 2L/ph",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      560,
+      569
+    ]
+  },
+  {
+    "text": "Huyết áp",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      654,
+      662
+    ]
+  },
+  {
+    "text": "110/70  mmHg",
+    "type": "KẾT_QUẢ_XÉT_NGHIỆM",
+    "position": [
+      663,
+      675
+    ]
+  },
+  {
+    "text": "Phổi rì rào phế nang",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "J81"
+    ],
+    "assertions": [],
+    "position": [
+      677,
+      697
+    ]
+  },
+  {
+    "text": "Đợt cấp COPD",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "J44.0"
+    ],
+    "assertions": [],
+    "position": [
+      853,
+      865
+    ]
+  },
+  {
+    "text": "Tâm phế mạn",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "J44.1"
+    ],
+    "assertions": [],
+    "position": [
+      868,
+      879
+    ]
+  },
+  {
+    "text": "Cơn tim nhanh nhĩ",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "R00.0"
+    ],
+    "assertions": [],
+    "position": [
+      882,
+      899
+    ]
+  },
+  {
+    "text": "Nhiễm khuẩn đường tiêu hóa",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "A04.9"
+    ],
+    "assertions": [],
+    "position": [
+      902,
+      928
+    ]
+  },
+  {
+    "text": "Tăng huyết áp",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "I10"
+    ],
+    "assertions": [],
+    "position": [
+      931,
+      944
+    ]
+  },
+  {
+    "text": "chụp x-quang ngực",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      1003,
+      1020
+    ]
+  },
+  {
+    "text": "chụp x-quang ngực",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      1080,
+      1097
+    ]
+  },
+  {
+    "text": "điện tâm đồ",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      1235,
+      1246
+    ]
+  },
+  {
+    "text": "nhịp chậm xoang",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      1256,
+      1271
+    ]
+  },
+  {
+    "text": "huyết",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "R78.0"
+    ],
+    "assertions": [],
+    "position": [
+      1300,
+      1305
+    ]
+  },
+  {
+    "text": "hạ huyết áp",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      410,
+      421
+    ]
+  },
+  {
+    "text": "huyết áp",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      426,
+      434
+    ]
+  }
+]

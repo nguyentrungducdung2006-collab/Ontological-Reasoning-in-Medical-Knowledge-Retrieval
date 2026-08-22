@@ -1,0 +1,42 @@
+[
+  {
+    "text": "chụp cắt lớp vi tính (ct)",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      57,
+      82
+    ]
+  },
+  {
+    "text": "tắc hẹp 80% động mạch thận trái",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "I70.1"
+    ],
+    "assertions": [],
+    "position": [
+      107,
+      138
+    ]
+  },
+  {
+    "text": "chụp cắt lớp vi tính (ct)",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      201,
+      226
+    ]
+  },
+  {
+    "text": "tắc hẹp 80% động mạch thận",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "I77.1"
+    ],
+    "assertions": [],
+    "position": [
+      236,
+      262
+    ]
+  }
+]

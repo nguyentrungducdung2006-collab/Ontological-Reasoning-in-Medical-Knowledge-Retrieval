@@ -1,0 +1,151 @@
+[
+  {
+    "text": "Rối loạn chuyển hóa tinh bột (amyloidosis)",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "M14.4*"
+    ],
+    "assertions": [],
+    "position": [
+      29,
+      71
+    ]
+  },
+  {
+    "text": "Bệnh thoái hóa tinh bột",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "E85.0"
+    ],
+    "assertions": [],
+    "position": [
+      308,
+      331
+    ]
+  },
+  {
+    "text": "bệnh thoái hóa tinh bột",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "E85.1"
+    ],
+    "assertions": [],
+    "position": [
+      806,
+      829
+    ]
+  },
+  {
+    "text": "bệnh",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [],
+    "assertions": [],
+    "position": [
+      989,
+      993
+    ]
+  },
+  {
+    "text": "thoái hóa tinh bột",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "E85.8"
+    ],
+    "assertions": [],
+    "position": [
+      994,
+      1012
+    ]
+  },
+  {
+    "text": "đa u tủy",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "C90.0"
+    ],
+    "assertions": [
+      "isNegated"
+    ],
+    "position": [
+      1110,
+      1118
+    ]
+  },
+  {
+    "text": "amyloidosis",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "M14.4*"
+    ],
+    "assertions": [],
+    "position": [
+      1134,
+      1145
+    ]
+  },
+  {
+    "text": "Bệnh amyloidosis tự miễn dịch",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "M14.4*"
+    ],
+    "assertions": [],
+    "position": [
+      1226,
+      1255
+    ]
+  },
+  {
+    "text": "LLQ",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      1270,
+      1273
+    ]
+  },
+  {
+    "text": "đau",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      1301,
+      1304
+    ]
+  },
+  {
+    "text": "amyloidosis",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "M14.4*"
+    ],
+    "assertions": [],
+    "position": [
+      342,
+      353
+    ]
+  },
+  {
+    "text": "amyloidosis",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "M14.4*"
+    ],
+    "assertions": [],
+    "position": [
+      1195,
+      1206
+    ]
+  },
+  {
+    "text": "amyloidosis",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "M14.4*"
+    ],
+    "assertions": [],
+    "position": [
+      1357,
+      1368
+    ]
+  }
+]

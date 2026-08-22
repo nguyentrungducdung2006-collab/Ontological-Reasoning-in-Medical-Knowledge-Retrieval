@@ -1,0 +1,348 @@
+[
+  {
+    "text": "Bệnh Kawasaki",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "M30.3"
+    ],
+    "assertions": [],
+    "position": [
+      3,
+      16
+    ]
+  },
+  {
+    "text": "sốt cấp kéo dài",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      53,
+      68
+    ]
+  },
+  {
+    "text": "phát ban toàn thân",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      84,
+      102
+    ]
+  },
+  {
+    "text": "viêm tim",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "I40.9"
+    ],
+    "assertions": [
+      "isNegated"
+    ],
+    "position": [
+      555,
+      563
+    ]
+  },
+  {
+    "text": "Kawasaki",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "M30.3"
+    ],
+    "assertions": [],
+    "position": [
+      670,
+      678
+    ]
+  },
+  {
+    "text": "Sốt cao kéo dài",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      1439,
+      1454
+    ]
+  },
+  {
+    "text": "Mắt đỏ",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      1534,
+      1540
+    ]
+  },
+  {
+    "text": "Viêm",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      1544,
+      1548
+    ]
+  },
+  {
+    "text": "kết mạc 2 bên",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "H10.3"
+    ],
+    "assertions": [],
+    "position": [
+      1549,
+      1562
+    ]
+  },
+  {
+    "text": "Ban đỏ toàn thân",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      1827,
+      1843
+    ]
+  },
+  {
+    "text": "dạng đa hình",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      1851,
+      1863
+    ]
+  },
+  {
+    "text": "mảng đỏ",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      1877,
+      1884
+    ]
+  },
+  {
+    "text": "Bệnh đa xơ cứng",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "G35"
+    ],
+    "assertions": [
+      "isNegated"
+    ],
+    "position": [
+      1916,
+      1931
+    ]
+  },
+  {
+    "text": "Ảo giác",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      1971,
+      1978
+    ]
+  },
+  {
+    "text": "Công thức máu",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      2042,
+      2055
+    ]
+  },
+  {
+    "text": "CRP",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      2057,
+      2060
+    ]
+  },
+  {
+    "text": "albumin",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      2083,
+      2090
+    ]
+  },
+  {
+    "text": "Xét nghiệm nước tiểu",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      2094,
+      2114
+    ]
+  },
+  {
+    "text": "Cấy máu",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      2118,
+      2125
+    ]
+  },
+  {
+    "text": "tim",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      2152,
+      2155
+    ]
+  },
+  {
+    "text": "ECG điện tâm đồ",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      2204,
+      2219
+    ]
+  },
+  {
+    "text": "6",
+    "type": "KẾT_QUẢ_XÉT_NGHIỆM",
+    "position": [
+      2221,
+      2222
+    ]
+  },
+  {
+    "text": "huyết khối",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "I74.9"
+    ],
+    "assertions": [],
+    "position": [
+      2634,
+      2644
+    ]
+  },
+  {
+    "text": "siêu âm tim",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      2841,
+      2852
+    ]
+  },
+  {
+    "text": "Bệnh Kawasaki",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "M30.3"
+    ],
+    "assertions": [],
+    "position": [
+      3407,
+      3420
+    ]
+  },
+  {
+    "text": "đỏ mắt",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [
+      "isFamily"
+    ],
+    "position": [
+      3587,
+      3593
+    ]
+  },
+  {
+    "text": "ban đỏ",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [
+      "isFamily"
+    ],
+    "position": [
+      3595,
+      3601
+    ]
+  },
+  {
+    "text": "Bệnh Kawasaki",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "M30.3"
+    ],
+    "assertions": [],
+    "position": [
+      25,
+      38
+    ]
+  },
+  {
+    "text": "bệnh Kawasaki",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "M30.3"
+    ],
+    "assertions": [],
+    "position": [
+      775,
+      788
+    ]
+  },
+  {
+    "text": "bệnh Kawasaki",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "M30.3"
+    ],
+    "assertions": [],
+    "position": [
+      1336,
+      1349
+    ]
+  },
+  {
+    "text": "bệnh Kawasaki",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "M30.3"
+    ],
+    "assertions": [],
+    "position": [
+      2233,
+      2246
+    ]
+  },
+  {
+    "text": "Kawasaki",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "M30.3"
+    ],
+    "assertions": [],
+    "position": [
+      274,
+      282
+    ]
+  },
+  {
+    "text": "Kawasaki",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "M30.3"
+    ],
+    "assertions": [],
+    "position": [
+      3036,
+      3044
+    ]
+  },
+  {
+    "text": "sốt cao kéo dài",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [
+      "isFamily"
+    ],
+    "position": [
+      3550,
+      3565
+    ]
+  }
+]

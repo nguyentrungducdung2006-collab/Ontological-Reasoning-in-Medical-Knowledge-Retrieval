@@ -1,0 +1,353 @@
+[
+  {
+    "text": "Đi ngoài phân đen",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      34,
+      51
+    ]
+  },
+  {
+    "text": "khó thở",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      53,
+      60
+    ]
+  },
+  {
+    "text": "đau bụng quanh rốn",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      106,
+      124
+    ]
+  },
+  {
+    "text": "nôn thức ăn lẫn máu",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      126,
+      145
+    ]
+  },
+  {
+    "text": "XHTH",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [],
+    "assertions": [],
+    "position": [
+      251,
+      255
+    ]
+  },
+  {
+    "text": "INR 15",
+    "type": "THUỐC",
+    "candidates": [
+      "2197499"
+    ],
+    "assertions": [],
+    "position": [
+      288,
+      294
+    ]
+  },
+  {
+    "text": "Van động mạch chủ cơ học",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "I35.1"
+    ],
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      370,
+      394
+    ]
+  },
+  {
+    "text": "glasgow",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      503,
+      510
+    ]
+  },
+  {
+    "text": "T1T2",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      621,
+      625
+    ]
+  },
+  {
+    "text": "RRPN",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      665,
+      669
+    ]
+  },
+  {
+    "text": "Xuất huyết tiêu hóa",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "K92.2"
+    ],
+    "assertions": [],
+    "position": [
+      812,
+      831
+    ]
+  },
+  {
+    "text": "Viêm phổi",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [],
+    "assertions": [],
+    "position": [
+      868,
+      877
+    ]
+  },
+  {
+    "text": "Van động mạch chủ cơ ",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "I35.0"
+    ],
+    "assertions": [],
+    "position": [
+      881,
+      902
+    ]
+  },
+  {
+    "text": "Đái tháo đường",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "E11.9"
+    ],
+    "assertions": [],
+    "position": [
+      909,
+      923
+    ]
+  },
+  {
+    "text": "Xét nghiệm máuKhí máu",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      970,
+      991
+    ]
+  },
+  {
+    "text": "Tổng phân tích tế bào máu ngoại vi",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      1048,
+      1082
+    ]
+  },
+  {
+    "text": "Thromboplastin",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      1115,
+      1129
+    ]
+  },
+  {
+    "text": "Prothrombin",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      1188,
+      1199
+    ]
+  },
+  {
+    "text": "Định lượng Fibrinogen",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      1247,
+      1268
+    ]
+  },
+  {
+    "text": "Điện giải đồ",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      1386,
+      1398
+    ]
+  },
+  {
+    "text": "AST",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      1435,
+      1438
+    ]
+  },
+  {
+    "text": "GOT",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      1440,
+      1443
+    ]
+  },
+  {
+    "text": "ALT",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      1448,
+      1451
+    ]
+  },
+  {
+    "text": "CRP",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      1486,
+      1489
+    ]
+  },
+  {
+    "text": "Troponin",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      1493,
+      1501
+    ]
+  },
+  {
+    "text": "tự chủ",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [
+      "isNegated"
+    ],
+    "position": [
+      1616,
+      1622
+    ]
+  },
+  {
+    "text": "CRP",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      1647,
+      1650
+    ]
+  },
+  {
+    "text": "227.0 mg/L",
+    "type": "KẾT_QUẢ_XÉT_NGHIỆM",
+    "position": [
+      1652,
+      1662
+    ]
+  },
+  {
+    "text": "Creatinin",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      1663,
+      1672
+    ]
+  },
+  {
+    "text": "46 µmol/L",
+    "type": "KẾT_QUẢ_XÉT_NGHIỆM",
+    "position": [
+      1675,
+      1684
+    ]
+  },
+  {
+    "text": "Kali",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      1685,
+      1689
+    ]
+  },
+  {
+    "text": "3.6 mmol/L",
+    "type": "KẾT_QUẢ_XÉT_NGHIỆM",
+    "position": [
+      1693,
+      1703
+    ]
+  },
+  {
+    "text": "Chụp CT Bụng",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      1743,
+      1755
+    ]
+  },
+  {
+    "text": "Ceftriaxone 1g",
+    "type": "THUỐC",
+    "candidates": [
+      "1665021"
+    ],
+    "assertions": [],
+    "position": [
+      1886,
+      1900
+    ]
+  },
+  {
+    "text": "đi ngoài phân đen",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      150,
+      167
+    ]
+  },
+  {
+    "text": "khó thở",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      169,
+      176
+    ]
+  },
+  {
+    "text": "Prothrombin",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      1217,
+      1228
+    ]
+  },
+  {
+    "text": "Troponin",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      1518,
+      1526
+    ]
+  },
+  {
+    "text": "Creatinin",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      1372,
+      1381
+    ]
+  }
+]

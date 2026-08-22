@@ -1,0 +1,70 @@
+[
+  {
+    "text": "rụng tóc từng mảng",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "L63.8"
+    ],
+    "assertions": [],
+    "position": [
+      35,
+      53
+    ]
+  },
+  {
+    "text": "Corticosteroid",
+    "type": "THUỐC",
+    "candidates": [
+      "1453443"
+    ],
+    "assertions": [],
+    "position": [
+      507,
+      521
+    ]
+  },
+  {
+    "text": "thiếu máu cơ tim cục bộ",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "I25.5"
+    ],
+    "assertions": [],
+    "position": [
+      998,
+      1021
+    ]
+  },
+  {
+    "text": "diphenylcyclopropenone",
+    "type": "THUỐC",
+    "candidates": [
+      "23377"
+    ],
+    "assertions": [],
+    "position": [
+      1116,
+      1138
+    ]
+  },
+  {
+    "text": "dinitrochlorobenzene",
+    "type": "THUỐC",
+    "candidates": [
+      "3470"
+    ],
+    "assertions": [],
+    "position": [
+      1158,
+      1178
+    ]
+  },
+  {
+    "text": "PUVA",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      1424,
+      1428
+    ]
+  }
+]

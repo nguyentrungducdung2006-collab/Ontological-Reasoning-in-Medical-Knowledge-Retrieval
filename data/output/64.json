@@ -1,0 +1,179 @@
+[
+  {
+    "text": "bệnh động mạch vành",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "I25.0"
+    ],
+    "assertions": [
+      "isFamily"
+    ],
+    "position": [
+      62,
+      81
+    ]
+  },
+  {
+    "text": "Vastarel",
+    "type": "THUỐC",
+    "candidates": [
+      "215422"
+    ],
+    "assertions": [],
+    "position": [
+      129,
+      137
+    ]
+  },
+  {
+    "text": "bệnh Graves",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [],
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      283,
+      294
+    ]
+  },
+  {
+    "text": "tăng lipid máu",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "E78.5"
+    ],
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      301,
+      315
+    ]
+  },
+  {
+    "text": "trimetazidine",
+    "type": "THUỐC",
+    "candidates": [
+      "10826"
+    ],
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      518,
+      531
+    ]
+  },
+  {
+    "text": "Nitramyl",
+    "type": "THUỐC",
+    "candidates": [
+      "1843833"
+    ],
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      810,
+      818
+    ]
+  },
+  {
+    "text": "đau thắt ngực",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      948,
+      961
+    ]
+  },
+  {
+    "text": "bệnh mạch vành",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "I25.0"
+    ],
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      969,
+      983
+    ]
+  },
+  {
+    "text": "đau đầu",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      1201,
+      1208
+    ]
+  },
+  {
+    "text": "chóng mặt",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      1210,
+      1219
+    ]
+  },
+  {
+    "text": "buồn nôn",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      1221,
+      1229
+    ]
+  },
+  {
+    "text": "đỏ mặt",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      1231,
+      1237
+    ]
+  },
+  {
+    "text": "Nitramyl",
+    "type": "THUỐC",
+    "candidates": [
+      "1843833"
+    ],
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      1508,
+      1516
+    ]
+  },
+  {
+    "text": "Vastarel",
+    "type": "THUỐC",
+    "candidates": [
+      "215422"
+    ],
+    "assertions": [
+      "isFamily"
+    ],
+    "position": [
+      243,
+      251
+    ]
+  }
+]

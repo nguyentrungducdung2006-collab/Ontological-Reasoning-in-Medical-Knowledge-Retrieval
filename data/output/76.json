@@ -1,0 +1,38 @@
+[
+  {
+    "text": "MÀY đay VÔ CĂN",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "L50.9"
+    ],
+    "assertions": [],
+    "position": [
+      267,
+      281
+    ]
+  },
+  {
+    "text": "mày đay vô căn",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "L50.1"
+    ],
+    "assertions": [],
+    "position": [
+      844,
+      858
+    ]
+  },
+  {
+    "text": "đay vô",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "L50.0"
+    ],
+    "assertions": [],
+    "position": [
+      960,
+      966
+    ]
+  }
+]

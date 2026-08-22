@@ -1,0 +1,353 @@
+[
+  {
+    "text": "Ung thư biểu mô tuyến đại tràng",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "D01.0"
+    ],
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      39,
+      70
+    ]
+  },
+  {
+    "text": "bệnh phổi tắc nghẽn mạn tính",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "J44.9"
+    ],
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      73,
+      101
+    ]
+  },
+  {
+    "text": "Đái tháo đường",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "E11.9"
+    ],
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      120,
+      134
+    ]
+  },
+  {
+    "text": "xơ gan do rượu",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "K70.3"
+    ],
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      137,
+      151
+    ]
+  },
+  {
+    "text": "đại tràng",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "K52.3"
+    ],
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      297,
+      306
+    ]
+  },
+  {
+    "text": "xơ gan do",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "K74.6"
+    ],
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      337,
+      346
+    ]
+  },
+  {
+    "text": "tụt",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      390,
+      393
+    ]
+  },
+  {
+    "text": "huyết áp",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "R03.0"
+    ],
+    "assertions": [],
+    "position": [
+      394,
+      402
+    ]
+  },
+  {
+    "text": "không rõ nguyên nhân",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      403,
+      423
+    ]
+  },
+  {
+    "text": "mệt mỏi",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      427,
+      434
+    ]
+  },
+  {
+    "text": "mệt mỏi",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      477,
+      484
+    ]
+  },
+  {
+    "text": "Viêm phổi bệnh viện",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "J15.8"
+    ],
+    "assertions": [],
+    "position": [
+      557,
+      576
+    ]
+  },
+  {
+    "text": "rung nhĩ",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "I48.9"
+    ],
+    "assertions": [],
+    "position": [
+      580,
+      588
+    ]
+  },
+  {
+    "text": "mệt mỏi kéo dài",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      826,
+      841
+    ]
+  },
+  {
+    "text": "đau bụng",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      927,
+      935
+    ]
+  },
+  {
+    "text": "hạ huyết áp",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      991,
+      1002
+    ]
+  },
+  {
+    "text": "mệt mỏi",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      1021,
+      1028
+    ]
+  },
+  {
+    "text": "mệt mỏi",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      1031,
+      1038
+    ]
+  },
+  {
+    "text": "bệnh bàn chân bẹt",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "M77.4"
+    ],
+    "assertions": [],
+    "position": [
+      1073,
+      1090
+    ]
+  },
+  {
+    "text": "khó thở khi gắng sức",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      1483,
+      1503
+    ]
+  },
+  {
+    "text": "ho mạn tính có đờm vàng loãng",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      1506,
+      1535
+    ]
+  },
+  {
+    "text": "phân nâu dương tính guaiac",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      1590,
+      1616
+    ]
+  },
+  {
+    "text": "huyết khối",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "I74.9"
+    ],
+    "assertions": [],
+    "position": [
+      1637,
+      1647
+    ]
+  },
+  {
+    "text": "26.3",
+    "type": "KẾT_QUẢ_XÉT_NGHIỆM",
+    "position": [
+      1648,
+      1652
+    ]
+  },
+  {
+    "text": "chụp x-quang ngực",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      1747,
+      1764
+    ]
+  },
+  {
+    "text": "phổi thùy",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "J98.1"
+    ],
+    "assertions": [],
+    "position": [
+      1772,
+      1781
+    ]
+  },
+  {
+    "text": "Viêm phổi bệnh viện",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "J15.8"
+    ],
+    "assertions": [],
+    "position": [
+      1932,
+      1951
+    ]
+  },
+  {
+    "text": "Rung nhĩ kèm nhịp",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "I48.9"
+    ],
+    "assertions": [],
+    "position": [
+      1954,
+      1971
+    ]
+  },
+  {
+    "text": "nhanh",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      1972,
+      1977
+    ]
+  },
+  {
+    "text": "trên thất",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "C71.5"
+    ],
+    "assertions": [],
+    "position": [
+      1978,
+      1987
+    ]
+  },
+  {
+    "text": "đại tràng",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "K52.3"
+    ],
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      264,
+      273
+    ]
+  },
+  {
+    "text": "trên thất",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "C71.5"
+    ],
+    "assertions": [],
+    "position": [
+      603,
+      612
+    ]
+  }
+]

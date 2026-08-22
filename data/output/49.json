@@ -1,0 +1,168 @@
+[
+  {
+    "text": "rụng tóc từng mảng",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      35,
+      53
+    ]
+  },
+  {
+    "text": "Ung thư vú di căn",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [],
+    "assertions": [],
+    "position": [
+      195,
+      212
+    ]
+  },
+  {
+    "text": "tràn dịch màng phổi trái",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "J90"
+    ],
+    "assertions": [],
+    "position": [
+      214,
+      238
+    ]
+  },
+  {
+    "text": "khó thở",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      286,
+      293
+    ]
+  },
+  {
+    "text": "tràn dịch màng ngoài",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "I31.3"
+    ],
+    "assertions": [],
+    "position": [
+      326,
+      346
+    ]
+  },
+  {
+    "text": "ung thư di căn",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [],
+    "assertions": [],
+    "position": [
+      397,
+      411
+    ]
+  },
+  {
+    "text": "nội thương tổn",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "R90.0"
+    ],
+    "assertions": [],
+    "position": [
+      604,
+      618
+    ]
+  },
+  {
+    "text": "Corticosteroid",
+    "type": "THUỐC",
+    "candidates": [
+      "1453443"
+    ],
+    "assertions": [],
+    "position": [
+      742,
+      756
+    ]
+  },
+  {
+    "text": "rụng tóc toàn bộ",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "L63.0"
+    ],
+    "assertions": [],
+    "position": [
+      948,
+      964
+    ]
+  },
+  {
+    "text": "diphenylcyclopropenone",
+    "type": "THUỐC",
+    "candidates": [
+      "23377"
+    ],
+    "assertions": [],
+    "position": [
+      1284,
+      1306
+    ]
+  },
+  {
+    "text": "dinitrochlorobenzene",
+    "type": "THUỐC",
+    "candidates": [
+      "3470"
+    ],
+    "assertions": [],
+    "position": [
+      1326,
+      1346
+    ]
+  },
+  {
+    "text": "viêm da tiếp xúc",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "L24.9"
+    ],
+    "assertions": [],
+    "position": [
+      1389,
+      1405
+    ]
+  },
+  {
+    "text": "mày đay",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "L50.9"
+    ],
+    "assertions": [],
+    "position": [
+      1535,
+      1542
+    ]
+  },
+  {
+    "text": "PUVA",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      1592,
+      1596
+    ]
+  },
+  {
+    "text": "viêm da tiếp xúc",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "L24.9"
+    ],
+    "assertions": [],
+    "position": [
+      1517,
+      1533
+    ]
+  }
+]

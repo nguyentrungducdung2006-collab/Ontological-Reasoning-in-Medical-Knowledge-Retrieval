@@ -1,0 +1,186 @@
+[
+  {
+    "text": "bệnh",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [],
+    "assertions": [],
+    "position": [
+      64,
+      68
+    ]
+  },
+  {
+    "text": "gút",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "M10.0"
+    ],
+    "assertions": [],
+    "position": [
+      69,
+      72
+    ]
+  },
+  {
+    "text": "bệnhgout",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "M10.2"
+    ],
+    "assertions": [],
+    "position": [
+      396,
+      404
+    ]
+  },
+  {
+    "text": "hạt tophi",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "M06.3"
+    ],
+    "assertions": [
+      "isNegated"
+    ],
+    "position": [
+      508,
+      517
+    ]
+  },
+  {
+    "text": "gout",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [],
+    "assertions": [
+      "isNegated"
+    ],
+    "position": [
+      529,
+      533
+    ]
+  },
+  {
+    "text": "máu",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "R78.0"
+    ],
+    "assertions": [
+      "isNegated"
+    ],
+    "position": [
+      985,
+      988
+    ]
+  },
+  {
+    "text": "xơ gan",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "K74.6"
+    ],
+    "assertions": [],
+    "position": [
+      1019,
+      1025
+    ]
+  },
+  {
+    "text": "3L4",
+    "type": "KẾT_QUẢ_XÉT_NGHIỆM",
+    "position": [
+      1289,
+      1292
+    ]
+  },
+  {
+    "text": "7L",
+    "type": "KẾT_QUẢ_XÉT_NGHIỆM",
+    "position": [
+      1319,
+      1321
+    ]
+  },
+  {
+    "text": "acid",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      1404,
+      1408
+    ]
+  },
+  {
+    "text": "uric",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "E79.0"
+    ],
+    "assertions": [],
+    "position": [
+      1409,
+      1413
+    ]
+  },
+  {
+    "text": "hạt tophi",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "M06.3"
+    ],
+    "assertions": [],
+    "position": [
+      558,
+      567
+    ]
+  },
+  {
+    "text": "hạt tophi",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "M06.3"
+    ],
+    "assertions": [],
+    "position": [
+      588,
+      597
+    ]
+  },
+  {
+    "text": "hạt tophi",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "M06.3"
+    ],
+    "assertions": [],
+    "position": [
+      764,
+      773
+    ]
+  },
+  {
+    "text": "hạt tophi",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "M06.3"
+    ],
+    "assertions": [
+      "isNegated"
+    ],
+    "position": [
+      908,
+      917
+    ]
+  },
+  {
+    "text": "hạt tophi",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "M06.3"
+    ],
+    "assertions": [],
+    "position": [
+      1356,
+      1365
+    ]
+  }
+]

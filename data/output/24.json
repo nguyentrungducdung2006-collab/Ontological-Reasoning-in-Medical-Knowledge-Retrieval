@@ -1,0 +1,419 @@
+[
+  {
+    "text": "mệt mỏi",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      49,
+      56
+    ]
+  },
+  {
+    "text": "vàng da",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      58,
+      65
+    ]
+  },
+  {
+    "text": "vàng mắt",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      67,
+      75
+    ]
+  },
+  {
+    "text": "Hội chứng nhiễm trùng nhiễm độc",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "A48.3"
+    ],
+    "assertions": [],
+    "position": [
+      181,
+      212
+    ]
+  },
+  {
+    "text": "sốt",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      256,
+      259
+    ]
+  },
+  {
+    "text": "paracetamol",
+    "type": "THUỐC",
+    "candidates": [
+      "161"
+    ],
+    "assertions": [
+      "isNegated"
+    ],
+    "position": [
+      320,
+      331
+    ]
+  },
+  {
+    "text": "vàng da",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [
+      "isNegated"
+    ],
+    "position": [
+      400,
+      407
+    ]
+  },
+  {
+    "text": "vàng niêm mạc",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [
+      "isNegated"
+    ],
+    "position": [
+      409,
+      422
+    ]
+  },
+  {
+    "text": "HBsAg",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      573,
+      578
+    ]
+  },
+  {
+    "text": "HBe",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      589,
+      592
+    ]
+  },
+  {
+    "text": "HBc IgG",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      610,
+      617
+    ]
+  },
+  {
+    "text": "HBc IgM",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      628,
+      635
+    ]
+  },
+  {
+    "text": "viêm gan vàng da ứ mật",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "K71.0"
+    ],
+    "assertions": [],
+    "position": [
+      658,
+      680
+    ]
+  },
+  {
+    "text": "Bilirubin",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      1053,
+      1062
+    ]
+  },
+  {
+    "text": "43 mmol/l",
+    "type": "KẾT_QUẢ_XÉT_NGHIỆM",
+    "position": [
+      1075,
+      1084
+    ]
+  },
+  {
+    "text": "Creatinin",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      1132,
+      1141
+    ]
+  },
+  {
+    "text": "GOT",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      1224,
+      1227
+    ]
+  },
+  {
+    "text": "542 U/l",
+    "type": "KẾT_QUẢ_XÉT_NGHIỆM",
+    "position": [
+      1229,
+      1236
+    ]
+  },
+  {
+    "text": "GPT",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      1238,
+      1241
+    ]
+  },
+  {
+    "text": "628",
+    "type": "KẾT_QUẢ_XÉT_NGHIỆM",
+    "position": [
+      1243,
+      1246
+    ]
+  },
+  {
+    "text": "GGT",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      1252,
+      1255
+    ]
+  },
+  {
+    "text": "234 U/l",
+    "type": "KẾT_QUẢ_XÉT_NGHIỆM",
+    "position": [
+      1257,
+      1264
+    ]
+  },
+  {
+    "text": "Deritis",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      1280,
+      1287
+    ]
+  },
+  {
+    "text": "prothrombin",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      1334,
+      1345
+    ]
+  },
+  {
+    "text": "viêm gan B",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "B18.19"
+    ],
+    "assertions": [
+      "isNegated",
+      "isFamily",
+      "isHistorical"
+    ],
+    "position": [
+      1578,
+      1588
+    ]
+  },
+  {
+    "text": "mệt mỏi",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      1712,
+      1719
+    ]
+  },
+  {
+    "text": "vàng da",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      1725,
+      1732
+    ]
+  },
+  {
+    "text": "nước tiểu vàng nhẹ",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [
+      "isNegated"
+    ],
+    "position": [
+      1804,
+      1822
+    ]
+  },
+  {
+    "text": "đại tiện phân thành",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [
+      "isNegated"
+    ],
+    "position": [
+      1824,
+      1843
+    ]
+  },
+  {
+    "text": "Glucose 5%",
+    "type": "THUỐC",
+    "candidates": [
+      "371773"
+    ],
+    "assertions": [],
+    "position": [
+      1997,
+      2007
+    ]
+  },
+  {
+    "text": "Philpovin 5g",
+    "type": "THUỐC",
+    "candidates": [
+      "1861956"
+    ],
+    "assertions": [],
+    "position": [
+      2108,
+      2120
+    ]
+  },
+  {
+    "text": "ALT",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      2193,
+      2196
+    ]
+  },
+  {
+    "text": "AST",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      2198,
+      2201
+    ]
+  },
+  {
+    "text": "Fortex 25mg",
+    "type": "THUỐC",
+    "candidates": [
+      "2109328"
+    ],
+    "assertions": [],
+    "position": [
+      2230,
+      2241
+    ]
+  },
+  {
+    "text": "25mg",
+    "type": "KẾT_QUẢ_XÉT_NGHIỆM",
+    "position": [
+      2237,
+      2241
+    ]
+  },
+  {
+    "text": "Vitamin",
+    "type": "THUỐC",
+    "candidates": [
+      "604318"
+    ],
+    "assertions": [],
+    "position": [
+      2332,
+      2339
+    ]
+  },
+  {
+    "text": "3B",
+    "type": "KẾT_QUẢ_XÉT_NGHIỆM",
+    "position": [
+      2340,
+      2342
+    ]
+  },
+  {
+    "text": "mệt mỏi",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      448,
+      455
+    ]
+  },
+  {
+    "text": "mệt mỏi",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      515,
+      522
+    ]
+  },
+  {
+    "text": "vàng da",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      860,
+      867
+    ]
+  },
+  {
+    "text": "vàng da",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [
+      "isNegated",
+      "isHistorical"
+    ],
+    "position": [
+      1410,
+      1417
+    ]
+  },
+  {
+    "text": "vàng mắt",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [
+      "isNegated",
+      "isHistorical"
+    ],
+    "position": [
+      1419,
+      1427
+    ]
+  },
+  {
+    "text": "viêm gan B",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "B18.19"
+    ],
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      1653,
+      1663
+    ]
+  }
+]

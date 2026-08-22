@@ -1,0 +1,79 @@
+[
+  {
+    "text": "ung thư đường mật",
+    "type": "CHẨN_ĐOÁN",
+    "candidates": [
+      "C22.1"
+    ],
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      183,
+      200
+    ]
+  },
+  {
+    "text": "run rẩy kèm",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      401,
+      412
+    ]
+  },
+  {
+    "text": "sốt",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      413,
+      416
+    ]
+  },
+  {
+    "text": "sốt",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      426,
+      429
+    ]
+  },
+  {
+    "text": "Augmentin",
+    "type": "THUỐC",
+    "candidates": [
+      "151392"
+    ],
+    "assertions": [],
+    "position": [
+      630,
+      639
+    ]
+  },
+  {
+    "text": "calcium",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      1052,
+      1059
+    ]
+  },
+  {
+    "text": "sắt",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      1061,
+      1064
+    ]
+  },
+  {
+    "text": "kẽm",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      1066,
+      1069
+    ]
+  }
+]
